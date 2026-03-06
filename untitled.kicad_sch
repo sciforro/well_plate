@@ -1,0 +1,1776 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "2d2e8e73-27d1-4d47-ad0f-49c75be9ab40")
+	(paper "A4")
+	(lib_symbols
+		(symbol "Device:LED"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LED"
+				(at 0 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Light emitting diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "LED diode"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "LED_0_1"
+				(polyline
+					(pts
+						(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy 1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "LED_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 74.93 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0850deef-c00b-4c3f-90be-30861cb067ad")
+		(property "Reference" "D3"
+			(at 78.74 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 78.74 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 74.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 74.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 74.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 74.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "15cbe87c-88c6-460a-bcbf-bf927bf661d3")
+		)
+		(pin "1"
+			(uuid "2d8347e5-f5cf-49ca-82f1-b3feddfd11c2")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D67")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D35")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D3")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D19")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D51")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D83")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 171.45 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "284bf29e-e1c9-44d1-a736-81ffbcdaa858")
+		(property "Reference" "D12"
+			(at 175.26 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 175.26 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 171.45 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 171.45 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 171.45 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 171.45 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8f86c8db-ab3c-48b1-85fc-019575f554ed")
+		)
+		(pin "1"
+			(uuid "0598f7b1-cce9-41dd-904f-9c0ababe9e15")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D76")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D44")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D12")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D28")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D60")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D92")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 53.34 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3016b5d8-fc44-4f76-a960-0ffa967dab84")
+		(property "Reference" "D1"
+			(at 57.15 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 57.15 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 53.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 53.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 53.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 53.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5af10882-c371-4c2c-a510-fae24f065e33")
+		)
+		(pin "1"
+			(uuid "1f54a050-f8a1-464a-8b3f-56d0a426d3cb")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D65")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D33")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D1")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D17")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D49")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D81")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 138.43 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a0c16b3-9ed9-4a3e-8ca1-a92277b1af06")
+		(property "Reference" "D9"
+			(at 142.24 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 142.24 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 138.43 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 138.43 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 138.43 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 138.43 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "5b33b7be-6989-4c47-977d-0bd3bdcf35b8")
+		)
+		(pin "1"
+			(uuid "991d668d-5925-4495-966e-4c73a6549bd5")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D73")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D41")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D9")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D25")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D57")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D89")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 128.27 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4988a53a-92f7-4af0-bb58-c873c14761c6")
+		(property "Reference" "D8"
+			(at 132.08 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 132.08 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 128.27 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 128.27 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 128.27 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 128.27 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "7f6f5f3f-4e10-42a0-924d-85fb9f051f42")
+		)
+		(pin "1"
+			(uuid "9e897c75-3028-4e1d-8700-8d1f60e8a7b8")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D72")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D40")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D8")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D24")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D56")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D88")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 116.84 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "548f230f-5c3d-43cb-9cff-e22543ffce81")
+		(property "Reference" "D7"
+			(at 120.65 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 120.65 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 116.84 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 116.84 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 116.84 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 116.84 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "cb381b2b-2451-479a-a952-1ea57a87ca7d")
+		)
+		(pin "1"
+			(uuid "13bcdd2a-1b87-4ef9-91cd-12445969d49a")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D71")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D39")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D7")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D23")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D55")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D87")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 86.36 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "585679fd-30cc-471f-ad63-f6600afa4084")
+		(property "Reference" "D4"
+			(at 90.17 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 90.17 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 86.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 86.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 86.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 86.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "ea3f9cff-ebf5-4cb0-95f8-b2870b0a4287")
+		)
+		(pin "1"
+			(uuid "6437d912-d450-4c90-891f-13c7ca1ca8e3")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D68")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D36")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D4")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D20")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D52")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D84")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 201.93 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6e1402bd-2736-430b-8666-e3745019748b")
+		(property "Reference" "D15"
+			(at 205.74 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 205.74 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 201.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 201.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 201.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 201.93 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e9a84095-5a28-4a97-b91d-5331cffe4b3c")
+		)
+		(pin "1"
+			(uuid "819faef4-c761-4888-869c-b4cf272966cd")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D79")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D47")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D15")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D31")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D63")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 149.86 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7c11826c-7e0b-473c-85eb-e3a49d067537")
+		(property "Reference" "D10"
+			(at 153.67 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 153.67 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 149.86 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 149.86 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 149.86 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 149.86 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "35ef1b70-f7b4-438b-be81-6aff8f4ed24c")
+		)
+		(pin "1"
+			(uuid "ff4fedf2-711e-498d-a1fc-6b8b3d9d91b8")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D74")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D42")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D10")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D26")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D58")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D90")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 106.68 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7f6d498d-15eb-4676-8155-56c7c34fa61d")
+		(property "Reference" "D6"
+			(at 110.49 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 110.49 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 106.68 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 106.68 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 106.68 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 106.68 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "316ec8e6-15a3-43f9-a5c7-2db79eb62ca8")
+		)
+		(pin "1"
+			(uuid "eafaf272-38ab-4da4-bfd2-172b2d8466b2")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D70")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D38")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D6")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D22")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D54")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D86")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 95.25 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8b6f1acf-d124-4821-b2ff-6376e6fde65a")
+		(property "Reference" "D5"
+			(at 99.06 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 99.06 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 95.25 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 95.25 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 95.25 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 95.25 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "8cd1c0a8-bc02-49fb-b693-9b434ddc3192")
+		)
+		(pin "1"
+			(uuid "e0b49b1d-1c94-4e6b-9aee-02698cec217c")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D69")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D37")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D5")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D21")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D53")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D85")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 160.02 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "940e25e9-2213-40aa-b137-eec9619d727d")
+		(property "Reference" "D11"
+			(at 163.83 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 163.83 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 160.02 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 160.02 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 160.02 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 160.02 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6bf91d30-ff7c-47e4-ac44-097ecc767f83")
+		)
+		(pin "1"
+			(uuid "7bdb7506-67ae-4260-a97d-1a11a1bcf5fa")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D75")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D43")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D11")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D27")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D59")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D91")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 213.36 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c707d192-78f8-45ed-8919-e0ac096e9613")
+		(property "Reference" "D16"
+			(at 217.17 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 217.17 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 213.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 213.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 213.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 213.36 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "822a6930-efb9-43bd-a328-f23c973e3400")
+		)
+		(pin "1"
+			(uuid "59edc5a0-c50e-47ca-9e86-a7e54ceb51af")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D80")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D48")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D16")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D32")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D64")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 64.77 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e5bffb8a-9258-4a71-9ff9-8092fe3578f2")
+		(property "Reference" "D2"
+			(at 68.58 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 68.58 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 64.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 64.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 64.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 64.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "95aff097-bead-4010-a044-4b22ec0bfbf8")
+		)
+		(pin "1"
+			(uuid "c69ebe95-1b3d-4fed-90ea-b5290b232282")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D66")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D34")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D2")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D18")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D50")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D82")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 180.34 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e952b606-2d11-4735-9354-99f39a0861f1")
+		(property "Reference" "D13"
+			(at 184.15 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 184.15 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 180.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 180.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 180.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 180.34 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "e2f2a24f-1bb5-4323-b8bb-47940b273ad3")
+		)
+		(pin "1"
+			(uuid "4da626b3-1ec3-4f1b-b3a5-51c751a628a7")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D77")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D45")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D13")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D29")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D61")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D93")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 191.77 41.91 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "eb634187-e212-4ae0-8b93-d011fa8aaea6")
+		(property "Reference" "D14"
+			(at 195.58 42.2274 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "LED"
+			(at 195.58 44.7674 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "laz_uvb:Untitled"
+			(at 191.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 191.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 191.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 191.77 41.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "789bbb41-b902-432d-96c0-25fad7f612fe")
+		)
+		(pin "1"
+			(uuid "93da9d10-e6f6-4159-92d7-d26d9fbc699f")
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88"
+					(reference "D78")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6"
+					(reference "D46")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/66bea1df-15a1-46eb-9229-ec329b90746e"
+					(reference "D14")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/6d9465fd-410c-4185-8f21-232dedcf7f4f"
+					(reference "D30")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/af374af9-2558-45df-b0d0-61eaf2be0323"
+					(reference "D62")
+					(unit 1)
+				)
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6/c3e6c6f2-0995-4b9b-b909-00f3af9424db"
+					(reference "D94")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

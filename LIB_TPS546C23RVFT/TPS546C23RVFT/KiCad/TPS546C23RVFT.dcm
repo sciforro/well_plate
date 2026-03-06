@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP TPS546C23RVFT
+D 4.5V to 18V, 35A, 2X Stackable Synchronous Buck Converter with PMBus supporting Telemetry
+K
+F http://www.ti.com/lit/gpn/tps546c23
+$ENDCMP
+#
+#End Doc Library

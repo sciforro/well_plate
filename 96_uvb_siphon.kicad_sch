@@ -1,0 +1,266 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "da98039b-7d8e-4aec-9245-56ad9ffb73e6")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 194.31 52.07)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "323c4efa-2a86-4a36-a4d1-1a2aa1bc2d88")
+		(property "Sheetname" "Untitled Sheet4"
+			(at 194.31 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 194.31 65.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 111.76 52.07)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "3d468cb7-3b3a-4fe1-8962-fdf98b0e36b6")
+		(property "Sheetname" "Untitled Sheet2"
+			(at 111.76 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 111.76 65.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 30.48 52.07)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "66bea1df-15a1-46eb-9229-ec329b90746e")
+		(property "Sheetname" "Untitled Sheet"
+			(at 30.48 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 30.48 65.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 71.12 52.07)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6d9465fd-410c-4185-8f21-232dedcf7f4f")
+		(property "Sheetname" "Untitled Sheet1"
+			(at 71.12 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 71.12 65.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 152.4 52.07)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "af374af9-2558-45df-b0d0-61eaf2be0323")
+		(property "Sheetname" "Untitled Sheet3"
+			(at 152.4 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 152.4 65.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 234.95 52.07)
+		(size 31.75 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "c3e6c6f2-0995-4b9b-b909-00f3af9424db")
+		(property "Sheetname" "Untitled Sheet5"
+			(at 234.95 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 234.95 65.3546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "96_uvb_siphon"
+				(path "/da98039b-7d8e-4aec-9245-56ad9ffb73e6"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
