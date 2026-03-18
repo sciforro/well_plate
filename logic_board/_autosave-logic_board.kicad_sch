@@ -3979,7 +3979,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 171.45 46.6852 0)
 			(effects
 				(font
@@ -4031,7 +4031,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "07ec46e5-6346-4493-9de2-13a1f695f16d")
-		(property "Reference" "C14"
+		(property "Reference" "C_bp6"
 			(at 259.08 99.0599 0)
 			(effects
 				(font
@@ -4049,7 +4049,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 256.2352 104.14 0)
 			(effects
 				(font
@@ -4085,7 +4085,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C14")
+					(reference "C_bp6")
 					(unit 1)
 				)
 			)
@@ -4101,7 +4101,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "10f52262-976d-4e96-9839-d9260cb380a8")
-		(property "Reference" "C22"
+		(property "Reference" "C_decp4"
 			(at 265.43 124.4599 0)
 			(effects
 				(font
@@ -4119,7 +4119,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 262.5852 129.54 0)
 			(effects
 				(font
@@ -4155,7 +4155,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C22")
+					(reference "C_decp4")
 					(unit 1)
 				)
 			)
@@ -4171,7 +4171,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "140570de-3d03-4eb4-b25a-0e73b3bc5c8d")
-		(property "Reference" "C20"
+		(property "Reference" "C_decp2"
 			(at 252.73 124.4599 0)
 			(effects
 				(font
@@ -4189,7 +4189,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 249.8852 129.54 0)
 			(effects
 				(font
@@ -4225,7 +4225,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C20")
+					(reference "C_decp2")
 					(unit 1)
 				)
 			)
@@ -4241,7 +4241,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16b836cf-295e-4f05-83c0-3ea33527ea17")
-		(property "Reference" "C18"
+		(property "Reference" "C_avin1"
 			(at 254 92.7099 0)
 			(effects
 				(font
@@ -4259,7 +4259,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 251.1552 97.79 0)
 			(effects
 				(font
@@ -4295,7 +4295,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C18")
+					(reference "C_avin1")
 					(unit 1)
 				)
 			)
@@ -4399,7 +4399,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 187.198 86.36 90)
 			(effects
 				(font
@@ -4467,7 +4467,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 16.51 26.3652 0)
 			(effects
 				(font
@@ -4519,7 +4519,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "37fdba1b-3937-4975-919b-6eaa38e881d3")
-		(property "Reference" "C1"
+		(property "Reference" "C_boot1"
 			(at 189.23 111.7599 0)
 			(effects
 				(font
@@ -4537,7 +4537,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 186.3852 116.84 0)
 			(effects
 				(font
@@ -4573,7 +4573,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C1")
+					(reference "C_boot1")
 					(unit 1)
 				)
 			)
@@ -4589,7 +4589,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38e91ba2-f77b-4ce0-92ce-8bb1f82d65d8")
-		(property "Reference" "C19"
+		(property "Reference" "C_decp1"
 			(at 246.38 124.4599 0)
 			(effects
 				(font
@@ -4607,7 +4607,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 243.5352 129.54 0)
 			(effects
 				(font
@@ -4643,7 +4643,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C19")
+					(reference "C_decp1")
 					(unit 1)
 				)
 			)
@@ -4675,7 +4675,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 154.94 69.5452 0)
 			(effects
 				(font
@@ -4743,7 +4743,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 154.94 61.9252 0)
 			(effects
 				(font
@@ -4811,7 +4811,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 175.26 53.848 90)
 			(effects
 				(font
@@ -4881,7 +4881,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 157.988 105.41 90)
 			(effects
 				(font
@@ -4933,7 +4933,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6cf0c17c-6e2e-4a53-8fae-e47713819b44")
-		(property "Reference" "R8"
+		(property "Reference" "R_bp3"
 			(at 242.57 92.71 90)
 			(effects
 				(font
@@ -4949,7 +4949,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 242.57 100.838 90)
 			(effects
 				(font
@@ -4985,7 +4985,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "R8")
+					(reference "R_bp3")
 					(unit 1)
 				)
 			)
@@ -5017,7 +5017,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 163.83 100.6348 0)
 			(effects
 				(font
@@ -5069,7 +5069,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "74c6e89c-dd39-4a84-9bc2-8e9d0bef099e")
-		(property "Reference" "R11"
+		(property "Reference" "R_rt1"
 			(at 200.66 78.7399 0)
 			(effects
 				(font
@@ -5087,7 +5087,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 199.898 80.01 90)
 			(effects
 				(font
@@ -5123,7 +5123,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "R11")
+					(reference "R_rt1")
 					(unit 1)
 				)
 			)
@@ -5378,7 +5378,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "855b4d0c-ab2c-4c7f-9289-37e44ee072ca")
-		(property "Reference" "C13"
+		(property "Reference" "C_bp3"
 			(at 276.86 101.5999 0)
 			(effects
 				(font
@@ -5396,7 +5396,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 274.0152 106.68 0)
 			(effects
 				(font
@@ -5432,7 +5432,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C13")
+					(reference "C_bp3")
 					(unit 1)
 				)
 			)
@@ -5464,7 +5464,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 196.85 53.848 90)
 			(effects
 				(font
@@ -5604,7 +5604,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 178.7652 128.27 0)
 			(effects
 				(font
@@ -5740,7 +5740,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 24.13 29.5148 0)
 			(effects
 				(font
@@ -5880,7 +5880,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 165.608 105.41 90)
 			(effects
 				(font
@@ -5948,7 +5948,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 185.42 47.498 90)
 			(effects
 				(font
@@ -6292,7 +6292,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c2b1fbec-ff09-42cd-9e14-7279ae5d6e55")
-		(property "Reference" "C21"
+		(property "Reference" "C_decp3"
 			(at 259.08 124.4599 0)
 			(effects
 				(font
@@ -6310,7 +6310,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 256.2352 129.54 0)
 			(effects
 				(font
@@ -6346,7 +6346,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C21")
+					(reference "C_decp3")
 					(unit 1)
 				)
 			)
@@ -6516,7 +6516,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 176.022 132.08 90)
 			(effects
 				(font
@@ -6586,7 +6586,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 182.118 86.36 90)
 			(effects
 				(font
@@ -6638,7 +6638,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e712f309-d18d-46a9-9b53-bde9b3d6c4d2")
-		(property "Reference" "C15"
+		(property "Reference" "C_bp6-2"
 			(at 265.43 99.0599 0)
 			(effects
 				(font
@@ -6656,7 +6656,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 262.5852 104.14 0)
 			(effects
 				(font
@@ -6692,7 +6692,7 @@
 		(instances
 			(project "logic_board"
 				(path "/984f484e-a458-4318-99f5-1011bbae4745"
-					(reference "C15")
+					(reference "C_bp6-2")
 					(unit 1)
 				)
 			)
@@ -6790,7 +6790,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 151.13 62.738 90)
 			(effects
 				(font
